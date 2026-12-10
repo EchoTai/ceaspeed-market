@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "name": "CEASpeed CEA2.X 脚本库",
+  "version": "1.0.0",
+  "author": "EchoTai",
+  "createdAt": "2026-12-10T03:08:08.880Z",
+  "generation": 1,
+  "groups": [
+    {
+      "path": "CEA2.X",
+      "permission": "editable",
+      "defaultShell": null,
+      "defaultCwd": null
+    },
+    {
+      "path": "CEA2.X/ConnectSystem",
+      "permission": "editable",
+      "defaultShell": null,
+      "defaultCwd": null
+    }
+  ],
+  "scripts": [
+    {
+      "id": "script_mxgwz2bw_u2z8djz3",
+      "groupPath": "CEA2.X/ConnectSystem",
+      "name": "connect_sos_only.bat",
+      "content": "adb -d root\r\nadb -d forward tcp:8855 tcp:6665\r\nadb -d connect 127.0.0.1:8855\r\nadb devices\r\npause",
+      "shellType": "cmd",
+      "cwd": "C:\\Users\\a8ekqrv\\Desktop\\bat\\CEA2.X\\ConnectSystem",
+      "timeoutMs": 120000,
+      "retry": 0,
+      "tags": [],
+      "hash": "sha256:6e71aa2956409d5ec77707a9fbd0a8b4f768dd30384237c23e19b748bd939c67"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ceaspeed-cea1x",
+    "name": "CEASpeed CEA1.X 脚本库",
+    "version": "1.0.0",
+    "author": "EchoTai",
+    "description": "CEA1.X 车机测试脚本合集（165 个脚本 / 60 个分组）",
+    "downloads": 0,
+    "rating": 5,
+    "artifact": "https://raw.githubusercontent.com/EchoTai/ceaspeed-market/main/CEA1.X.cspack.json",
+    "artifactHash": "sha256:a973390b81e5b639fc3f9f3e4ce81efff63cc233daa7e2ddbef3c164cc38b6c6"
+  },
+  {
+    "id": "ceaspeed-cea2x",
+    "name": "CEASpeed CEA2.X 脚本库",
+    "version": "1.0.0",
+    "author": "EchoTai",
+    "description": "CEA2.X 车机测试脚本合集（1 个脚本 / 2 个分组）",
+    "downloads": 0,
+    "rating": 5,
+    "artifact": "https://raw.githubusercontent.com/EchoTai/ceaspeed-market/main/CEA2.X.cspack.json",
+    "artifactHash": "sha256:944e0437cc8597ac0fd01064fabe046fe2869d49c6fded19230b7c65863dbdfd"
+  }
+]
