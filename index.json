@@ -7,8 +7,8 @@
     "description": "CEA1.X 车机测试脚本合集（165 个脚本 / 60 个分组）",
     "downloads": 0,
     "rating": 5,
-    "artifact": "https://cdn.jsdelivr.net/gh/EchoTai/ceaspeed-market@main/CEA1.X.cspack.json",
-    "artifactHash": "sha256:fefd57258fa9aba072dd7c3d097f3b96f93cc981d7bc90322f62ac966b16c224"
+    "artifact": "https://cdn.jsdelivr.net/gh/EchoTai/ceaspeed-market@v1/CEA1.X.cspack.json",
+    "artifactHash": "sha256:ba98b40ed113b538d467e6fc04f7890c7eb1879a9dcc689890ff588c0eefe26a"
   },
   {
     "id": "ceaspeed-cea2x",
@@ -18,7 +18,7 @@
     "description": "CEA2.X 车机测试脚本合集（1 个脚本 / 2 个分组）",
     "downloads": 0,
     "rating": 5,
-    "artifact": "https://cdn.jsdelivr.net/gh/EchoTai/ceaspeed-market@main/CEA2.X.cspack.json",
-    "artifactHash": "sha256:653cc8d28515093b85a640b65580c2a3380312e33306d49237aebc640e7ee6a6"
+    "artifact": "https://cdn.jsdelivr.net/gh/EchoTai/ceaspeed-market@v1/CEA2.X.cspack.json",
+    "artifactHash": "sha256:77a381e8db377a17a855d0314a8fe5ff5e80e0329fb91fda0326eef01763a941"
   }
 ]
